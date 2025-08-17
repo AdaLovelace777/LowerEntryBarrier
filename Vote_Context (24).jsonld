@@ -1,0 +1,56 @@
+{
+  "@context": {
+    "CIP100": "https://github.com/cardano-foundation/CIPs/blob/master/CIP-0100/README.md#",
+    "hashAlgorithm": "CIP100:hashAlgorithm",
+    "body": {
+      "@id": "CIP100:body",
+      "@context": {
+        "references": {
+          "@id": "CIP100:references",
+          "@container": "@set",
+          "@context": {
+            "GovernanceMetadata": "CIP100:GovernanceMetadataReference",
+            "Other": "CIP100:OtherReference",
+            "label": "CIP100:reference-label",
+            "uri": "CIP100:reference-uri",
+            "referenceHash": {
+              "@id": "CIP100:referenceHash",
+              "@context": {
+                "hashDigest": "CIP100:hashDigest",
+                "hashAlgorithm": "CIP100:hashAlgorithm"
+              }
+            }
+          }
+        },
+        "comment": "CIP100:comment",
+        "externalUpdates": {
+          "@id": "CIP100:externalUpdates",
+          "@context": {
+            "title": "CIP100:update-title",
+            "uri": "CIP100:uri"
+          }
+        }
+      }
+    },
+    "authors": {
+      "@id": "CIP100:authors",
+      "@container": "@set",
+      "@context": {
+        "name": "http://xmlns.com/foaf/0.1/name",
+        "witness": {
+          "@id": "CIP100:witness",
+          "@context": {
+            "witnessAlgorithm": "CIP100:witnessAlgorithm",
+            "publicKey": "CIP100:publicKey",
+            "signature": "CIP100:signature"
+          }
+        }
+      }
+    }
+  },
+  "authors": [],
+  "body": {
+    "comment": "I vote YES because NFTCDN has already proven itself as critical infrastructure for Cardano native assets, serving projects like Eternl, NMKR, Pool.pm, and NEWM with 100% uptime since 2022. By funding 18 months of free access, this proposal removes the $100k+ cost and 9+ months of development time each project currently faces to build equivalent systems, saving the ecosystem an estimated $5.5M and 39,000 developer hours. This directly accelerates adoption of NFTs and FTs, improves user experience with faster, reliable media delivery, and aligns with Cardano’s 2025 roadmap goals of lowering barriers to building and increasing usage. While sustainability beyond 18 months must be addressed, the relatively modest ₳605k spend delivers high ROI and broad ecosystem value."
+  },
+  "hashAlgorithm": "blake2b-256"
+}
